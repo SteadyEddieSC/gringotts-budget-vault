@@ -25,7 +25,7 @@
     "privacy:history": "node scripts/privacy-history-scan.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.64.1",
     "typescript": "5.9.2"
   }
